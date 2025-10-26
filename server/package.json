@@ -1,0 +1,17 @@
+{
+"name": "reservation-server",
+"version": "1.0.0",
+"type": "module",
+"scripts": {
+"dev": "node server.js",
+"init": "node server.js --init"
+},
+"dependencies": {
+"better-sqlite3": "^9.4.0",
+"cors": "^2.8.5",
+"dotenv": "^16.4.5",
+"express": "^4.19.2",
+"morgan": "^1.10.0",
+"zod": "^3.23.8"
+}
+}
